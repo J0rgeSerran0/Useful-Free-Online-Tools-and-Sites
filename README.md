@@ -350,6 +350,7 @@ List of some useful free online tools and sites
 - [**FillSign** - (*Fill out and sign PDF forms entirely in your browser — 100% client-side, no upload, no signup*)](https://fillsign.app)
 - [**I love PDF** - (*Reduce file size while optimizing for maximal PDF quality*)](https://www.ilovepdf.com/compress_pdf)
 - [**Issuu Downloader - New** - (*Download the documents that you can find at Issuu*)](https://issuu.downloader.is/)
+- [**Mail Archive PDF** - (*Convert .eml, .emlx, .mbox and Gmail Takeout files to PDF; two-page preview is free, full export is a paid plan*)](https://mailtopdf.top/en)
 - [**PDF escape** - (*The original online Free PDF editor & form filler*)](https://www.pdfescape.com/)
 - [**PDF Studio - Repair PDF** - (*Repair your corrupted PDF*)](https://pdfsstudio.com/repair-pdf)
 - [**PDF Toolbox** - (*Privacy-first browser-based PDF toolkit — compress, merge, split, convert, encrypt & decrypt PDFs. All processing done locally via WebAssembly, no file uploads*)](https://pdftoolbox.tech)
