@@ -102,6 +102,7 @@ List of some useful free online tools and sites
 - [**Big Speak** - (*Generate English speech from text with AI*)](https://bigspeak.ai/)
 - [**Bing Image Generator** - (*Create images from words with AI*)](https://www.bing.com/images/create)
 - [**Bored Humans** - (*Teaches you how to create new art like a real painter would*)](https://boredhumans.com/art.php)
+- [**BotsTest** - (*Browse robotics and embodied AI resources with source links*)](https://botstest.com/)
 - [**ChatGPT** - (*Optimizing Language Models for Dialogue*)](https://openai.com/blog/chatgpt/)
 - [**ChordChord** - (*ChordChord makes it easy to start your music*)](https://chordchord.com/)
 - [**ChordSeqAI** - (*Compose Chord Progressions*)](https://chordseqai.com/app) - [Open Source Project](https://github.com/PetrIvan/chord-seq-ai-app)
