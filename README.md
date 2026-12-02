@@ -230,7 +230,6 @@ List of some useful free online tools and sites
 - [**Simple Sourdough Calculator** - (*A calculator for the Home Baker using Baker's Math. No more mental math in the kitchen.*)](https://sourdoughcalculator.info/)
 
 ## <a name="calculators_and_converters"></a>**Calculators & Converters**
-- [**Muxtly** - (*230+ free online calculators, converters, and generators that run entirely in your browser. No data leaves your device — every calculation happens locally for maximum privacy.*)](https://muxtly.com)
 - [**Acalcia** - (*Free no-signup money & tax calculators for freelancers, online sellers, and creators — self-employment & quarterly tax, marketplace/payment fees, pricing/margin, and a PDF invoice generator. 100% in-browser*)](https://acalcia.com)
 - [**Acceleration Converter** - (*Convert between Acceleration units*)](https://convertlive.com/c/convert/acceleration)
 - [**Angle Converter** - (*Convert between Angle units*)](https://convertlive.com/c/convert/angle)
@@ -257,6 +256,7 @@ List of some useful free online tools and sites
 - [**Mac PPI Calculator & Retina Checker** - (*Calculate a monitor's pixel density and whether it renders Retina-sharp on macOS, with a HiDPI scaling preview*)](https://retinadesk.com/tools/ppi-calculator/)
 - [**Mini Tools** - (*Free multilingual tools including UK tax calculator, take-home pay calculator, VAT calculator, mortgage calculator, image hosting with Markdown links, PDF tools, and developer utilities*)](https://mini-tools.uk)
 - [**Morse Code Translator** - (*Translate Morse code from text, images, audio, and light, with support for multiple languages*)](https://www.themorselab.com/)
+- [**Muxtly** - (*230+ free online calculators, converters, and generators that run entirely in your browser. No data leaves your device — every calculation happens locally for maximum privacy.*)](https://muxtly.com)
 - [**Nutilz - Aspect Ratio Calculator** - (*Find or scale aspect ratios for video, photo, and design work — enter dimensions to get the simplified ratio, or scale to a new size preserving the same ratio. Free, no signup*)](https://nutilz.com/aspect-ratio)
 - [**Nutilz - Body Fat Calculator** - (*Calculate body fat percentage using the U.S. Navy circumference method or the BMI formula. Metric and imperial units. Free, instant, no sign-up*)](https://nutilz.com/body-fat-calculator)
 - [**Nutilz - Budget Calculator** - (*Plan your monthly budget — enter income and expenses, see remaining balance, and compare your spending to the 50/30/20 rule. Free, no signup*)](https://nutilz.com/budget-calculator)
