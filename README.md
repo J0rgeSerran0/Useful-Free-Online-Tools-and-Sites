@@ -282,6 +282,7 @@ List of some useful free online tools and sites
 - [**Torque Converter** - (*Convert between Torque units*)](https://convertlive.com/c/convert/torque)
 - [**UnitConv** - (*Convert common measurement units in six languages*)](https://unitconv.online/)
 - [**UtilGears** - (*100+ free, privacy-first calculators, converters and text/developer tools — no signup, runs in your browser*)](https://utilgears.com)
+- [**UtilPick** - (*Free browser-based tools for PDFs, images, audio, text and everyday calculations — merge and compress PDFs, compress images, edit audio, no upload and no sign-up, in English, Korean and Japanese*)](https://utilpick.com/en)
 - [**Volume Converter** - (*Convert between Volume units*)](https://convertlive.com/c/convert/volume)
 - [**Weight Converter** - (*Convert between Weight units*)](https://convertlive.com/c/convert/weight)
 
