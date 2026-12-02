@@ -931,6 +931,7 @@ Thanks to:
 - [Shashank Vats](https://github.com/vats-shashank)
 - [Spark X](https://github.com/sparkxxf)
 - [Stevesmit](https://github.com/stevesmit)
+- [terrywong028](https://github.com/terrywong028)
 - [tzhkai](https://github.com/tzhkai)
 - [watchdb](https://github.com/watchdb)
 - [webjser](https://github.com/webjser)
