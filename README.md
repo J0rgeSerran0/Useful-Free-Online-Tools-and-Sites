@@ -507,15 +507,16 @@ List of some useful free online tools and sites
 
 ## <a name="miscelanea"></a>**Miscelanea**
 - [**Avion Safety Network** - (*Database of aerial accidents since 1930*)](https://aviation-safety.net/)
+- [**Codeswap** - (*815+ free browser-based developer tools spanning JSON, regex, converters, and more, no signup*)](https://codeswap.net/)
 - [**Dictation** - (*Speech recognition to write emails and documents in Google Chrome*)](https://dictation.io/)
 - [**GitHub Star History** - (*Compare GitHub Projects by stars*)](https://www.star-history.com/)
 - [**Nuclear Blast Simulator** - (*Experience the power of a nuclear blast in your area*)](https://outrider.org/nuclear-weapons/interactive/bomb-blast)
 - [**This Person Not Exist** - (*Creates an image of a person that not exist*)](https://thispersondoesnotexist.com/)
 - [**Paper Sizes** - (*Calculates between Size, PPI/DPI and Width/Height*)](https://www.papersizes.org/a-sizes-in-pixels.htm)
+- [**PickerSpin** - (*Spin a wheel to pick names or winners, roll dice, call bingo numbers, and make random teams — provably fair, no signup*)](https://pickerspin.co/)
 - [**PuzzleGenio** - (*Free online puzzle generator for jigsaw, crossword, word search and sudoku puzzles*)](https://www.puzzlegenio.com/)
 - [**Scrt.link** - (*Share a Secret - Link that only works one time and then self-destructs*)](https://scrt.link/)
 - [**Ultimate Wheel Spin** (*Randomly pick names by spinning a wheel*)](https://ultimatewheelspin.com/)
-- [**Codeswap** - (*815+ free browser-based developer tools spanning JSON, regex, converters, and more, no signup*)](https://codeswap.net/)
 
 ## <a name="maps"></a>**Museums**
 - [**Basilica di San Pietro** - (*Virtual 3D Tour*)](https://virtual.basilicasanpietro.va/en)
@@ -924,6 +925,7 @@ Thanks to:
 - [Patrick Lurch](https://github.com/plurch)
 - [Peter Hootman](https://github.com/peterhootman)
 - [Pikulin.PW](https://github.com/pikulinpw)
+- [rameshadapa](https://github.com/artech1986)
 - [readjack](https://github.com/readjack)
 - [Robin0725](https://github.com/Robin0725)
 - [Ronnie2025](https://github.com/Ronnie2025)
