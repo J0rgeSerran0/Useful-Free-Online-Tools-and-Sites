@@ -255,6 +255,7 @@ List of some useful free online tools and sites
 - [**Length Converter** - (*Convert between Length units*)](https://convertlive.com/c/convert/length)
 - [**Mac Cable Bandwidth Calculator** - (*Check whether a USB-C, HDMI, DisplayPort, or Thunderbolt cable can drive 4K120, 5K60, or 6K on a Mac*)](https://retinadesk.com/tools/cable-bandwidth-calculator/)
 - [**Mac PPI Calculator & Retina Checker** - (*Calculate a monitor's pixel density and whether it renders Retina-sharp on macOS, with a HiDPI scaling preview*)](https://retinadesk.com/tools/ppi-calculator/)
+- [**Marquorum Commission Calculator** - (*Free calculator that illustrates direct affiliate commission per payment and across a selected number of successful monthly payments for one Marquorum subscription. No signup required.*)](https://marquorum.com/commissions-and-payouts)
 - [**Mini Tools** - (*Free multilingual tools including UK tax calculator, take-home pay calculator, VAT calculator, mortgage calculator, image hosting with Markdown links, PDF tools, and developer utilities*)](https://mini-tools.uk)
 - [**Morse Code Translator** - (*Translate Morse code from text, images, audio, and light, with support for multiple languages*)](https://www.themorselab.com/)
 - [**Muxtly** - (*230+ free online calculators, converters, and generators that run entirely in your browser. No data leaves your device — every calculation happens locally for maximum privacy.*)](https://muxtly.com)
