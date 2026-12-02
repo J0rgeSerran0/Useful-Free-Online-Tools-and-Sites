@@ -619,6 +619,7 @@ List of some useful free online tools and sites
 - [**UUP Dump** - (*Download UUP files from Windows Update servers with ease*)](https://uupdump.net/)
 
 ## <a name="painting"></a>**Painting**
+- [**Play Color by Number** - (*Free browser-local pixel and smooth vector SVG color-by-number studio with 66 palettes, photo converter, and printable PDF worksheets*)](https://playcolorbynumber.com/)
 - [**Vervette Fluid SandBox** - (*Artistic oleo pinting*)](https://www.taron.de/Vervette/sandbox/)
 
 ## <a name="photography_and_photographers"></a>**Photography & Photographers**
