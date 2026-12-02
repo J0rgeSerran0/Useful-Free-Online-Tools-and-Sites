@@ -895,6 +895,7 @@ Thanks to:
 - [chengxing](https://github.com/aichengcc)
 - [chugzb](https://github.com/chugzb)
 - [Coder Avi Verma](https://github.com/coderaviverma)
+- [contentforgecms](https://github.com/contentforgecms)
 - [cser700](https://github.com/cser700)
 - [Daniel Gottstein](https://github.com/GottsteinDaniel)
 - [Dharma Tamang](https://github.com/dharma0009)
