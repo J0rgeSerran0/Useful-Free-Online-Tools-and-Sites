@@ -920,6 +920,7 @@ Thanks to:
 - [Mhmd-Husseini](https://github.com/Mhmd-Husseini)
 - [Mohammed Almuhanna](https://github.com/Goo6i)
 - [mohamed nasreldeen salem](https://github.com/mohnsrmm)
+- [Nicholas Major](https://github.com/nmajor)
 - [PariSh KhAn](https://github.com/ParishKhan)
 - [Patrick Lurch](https://github.com/plurch)
 - [Peter Hootman](https://github.com/peterhootman)
