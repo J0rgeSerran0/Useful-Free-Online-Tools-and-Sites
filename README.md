@@ -909,6 +909,7 @@ Thanks to:
 - [Javed Iqbal](https://github.com/javediqbal8381)
 - [JeremyGDM](https://github.com/JeremyGDM)
 - [Johin](https://github.com/Johin2)
+- [Josan](https://github.com/Josanshuo)
 - [Jose María Estrade](https://github.com/josemalive)
 - [kadefun](https://github.com/kadefun)
 - [karuha-m](https://github.com/karuha-m)
