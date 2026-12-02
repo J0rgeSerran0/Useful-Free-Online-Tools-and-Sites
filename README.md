@@ -349,6 +349,7 @@ List of some useful free online tools and sites
 - [**Adobe Compress PDF** - (*Drag and drop a PDF to reduce its file size fast*)](https://www.adobe.com/in/acrobat/online/compress-pdf.html)
 - [**Convertio** - (*Converts EPUB to PDF*)](https://convertio.co/es/epub-pdf/)
 - [**Delete PDF Pages** - (*Delete pages from a PDF file*)](https://www.convertidor.mx/herramientas/quitar-paginas-de-pdf.html)
+- [**DiffChecker - Documents** - (*Compare documents. Find the difference between Word or PDF files*)](https://www.diffchecker.com/word-pdf-compare/)
 - [**Extract PDF Pages** - (*Extract certain pages from a pdf file*)](https://www.convertidor.mx/herramientas/extraer-paginas-de-pdf.html)
 - [**FillSign** - (*Fill out and sign PDF forms entirely in your browser — 100% client-side, no upload, no signup*)](https://fillsign.app)
 - [**I love PDF** - (*Reduce file size while optimizing for maximal PDF quality*)](https://www.ilovepdf.com/compress_pdf)
@@ -370,6 +371,7 @@ List of some useful free online tools and sites
 - [**TempMail** - (*Create a temporary email address*)](https://temp-mail.org/en)
 
 ## <a name="excel"></a>**Excel**
+- [**DiffChecker - Excel** - (*Compare Excel files and other spreadsheets. Find the difference between two excel files and other spreadsheets*)](https://www.diffchecker.com/excel-compare/)
 - [**Excel to Markdown** - (*Convert XLSX, XLS, and CSV files to Markdown tables locally in the browser; no account or file upload required*)](https://exceltomd.com/excel-to-markdown)
 
 ## <a name="fonts"></a>**Fonts**
@@ -439,6 +441,7 @@ List of some useful free online tools and sites
 - [**BulkPicTools - WebP to JPG Converter** - (*Batch convert WebP to JPG locally, auto-detects animated WebP and transparent backgrounds, no upload*)](https://bulkpictools.com/tools/convert/webp-to-jpg)
 - [**Convert Image Free** - (*Convert JPG, PNG, WebP, AVIF, HEIC and ICO images in your browser, files never leave your device*)](https://convertimagefree.com/)
 - [**DeerImage** - (*Free Chinese-language image toolbox for ID photos, signatures, drawing, compression, conversion and editing; processing stays in the browser, no upload or sign-up*)](https://deerimage.com/)
+- [**DiffChecker - Images** - (*Compare images. Find the difference between pictures or other images*)](https://www.diffchecker.com/image-compare/)
 - [**Dummy Image Generator** - (*Quickly and easily create placeholder images*)](https://www.websiteplanet.com/webtools/dummy-images-generator/)
 - [**Ezgif - Effects** - (*Add effects to images*)](https://ezgif.com/effects) 
 - [**Ezgif - GIF Maker** - (*Online GIF maker and image editor*)](https://ezgif.com/maker)
@@ -812,6 +815,7 @@ List of some useful free online tools and sites
 
 ## <a name="strings_and_texts"></a>**Strings and Texts**
 - [**Characters and Symbols** - (*Standard ASCII set, HTML Entity names, ISO 10646, ISO 8879, ISO 8859-1 Latin alphabet No. 1*)](https://ascii.cl/htmlcodes.htm)
+- [**DiffChecker - Text** - (*Compare text. Find the difference between two text files*)](https://www.diffchecker.com/)
 - [**Nutilz - Anagram Solver** - (*Find every valid word hidden in a set of letters, with a minimum word-length filter — useful for Scrabble, Words With Friends, and crosswords. Free, no signup*)](https://nutilz.com/anagram-solver)
 - [**String Utilities** - (*Counts the characters, words, lines, reverts the text, and converts text to lowercase or UPPERCASE*)](https://www.appdevtools.com/string-utilities)
 - [**TextBases** - (*Free browser-based text and developer tools with no signup*)](https://textbases.app/)
