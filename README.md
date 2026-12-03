@@ -275,6 +275,7 @@ List of some useful free online tools and sites
 - [**RAID / ZFS / unRAID Storage Calculator** - (*Usable capacity, fault tolerance, and cost per TB across RAID, ZFS, and unRAID*)](https://dalil-tech.com/raid-calculator)
 - [**Self-Hosting vs SaaS Cost Calculator** - (*Compares the real cost of self-hosting against a SaaS subscription over time*)](https://dalil-tech.com/self-hosting-cost-calculator)
 - [**Speed Converter** - (*Convert between Speed units*)](https://convertlive.com/c/convert/speed)
+- [**Swavent Tools** - (*Free collection of 10 no-sign-up calculators: salary-to-hourly, freelance hourly rate, self-employment tax, paycheck, invoice generation, break-even, profit margin, zakat, percentage, and GPA*)](https://swavent.com/en/tools)
 - [**Time Converter** - (*Convert between Time units*)](https://convertlive.com/c/convert/time)
 - [**ToolKnit** - (*76 free browser-based tools for PDF, image, video, audio, text, calculators, time, charting and more. No uploads, no sign-up, 100% client-side, no watermarks*)](https://toolknit.com)
 - [**Tooletto**] - (*Free online tools that run entirely in your browser — compress images, edit PDFs, format code and convert files. No upload, no signup, no limits*)](https://tooletto.com)
