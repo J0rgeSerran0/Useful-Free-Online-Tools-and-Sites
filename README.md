@@ -513,6 +513,7 @@ List of some useful free online tools and sites
 - [**Desmos** - (*Graphs online*)](https://www.desmos.com/calculator)
 
 ## <a name="miscelanea"></a>**Miscelanea**
+- [**Ant Games** - (*Free original browser games with no sign-up and no pay-to-win: 3D spaceship builder WARSHIP WORKSHOP, train physics bridge sim BRIDGE STRESS TEST, arena brawler SCARECROW SMASHER, and space survivor roguelite STAR AGAINST THE DARK*)](https://antgames.ai)
 - [**Avion Safety Network** - (*Database of aerial accidents since 1930*)](https://aviation-safety.net/)
 - [**Codeswap** - (*815+ free browser-based developer tools spanning JSON, regex, converters, and more, no signup*)](https://codeswap.net/)
 - [**Dictation** - (*Speech recognition to write emails and documents in Google Chrome*)](https://dictation.io/)
