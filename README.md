@@ -319,6 +319,7 @@ List of some useful free online tools and sites
 - [**US Brand Colors** - (*Brand Colors and Palettes*)](https://usbrandcolors.com/)
 
 ## <a name="cron"></a>**Cron**
+- [**12happy Cron Expression Explainer** - (*Explains a cron expression in plain English, field by field, with the next 5 run times in UTC*)](https://www.12hpy.com/tools/cron-expression?utm_source=free-online-tools&utm_medium=github-list)
 - [**Cron Expression Descriptor** - (*Describes Cron expressions as human readable text*)](https://bradymholt.github.io/cron-expression-descriptor/)
 - [**Cron Schedule Tool** - (*Quick and simple editor for cron schedule expressions*)](https://crontab.guru/)
 - [**JustInBrowser Cron Generator** - (*Build and decode cron expressions with a plain-English description and presets*)](https://www.justinbrowser.com/tools/cron-generator)
