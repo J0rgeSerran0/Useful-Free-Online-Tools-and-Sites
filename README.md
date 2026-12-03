@@ -514,6 +514,7 @@ List of some useful free online tools and sites
 
 ## <a name="miscelanea"></a>**Miscelanea**
 - [**Avion Safety Network** - (*Database of aerial accidents since 1930*)](https://aviation-safety.net/)
+- [**Christmas Scavenger Hunt** - (*Free printable double-sided Christmas scavenger hunt clue cards, gift riddles, cipher hunts, and parent answer key as US Letter & A4 PDFs — client-side, no signup*)](https://christmasscavengerhunt.com/)
 - [**Codeswap** - (*815+ free browser-based developer tools spanning JSON, regex, converters, and more, no signup*)](https://codeswap.net/)
 - [**Dictation** - (*Speech recognition to write emails and documents in Google Chrome*)](https://dictation.io/)
 - [**GitHub Star History** - (*Compare GitHub Projects by stars*)](https://www.star-history.com/)
@@ -947,6 +948,7 @@ Thanks to:
 - [Shashank Vats](https://github.com/vats-shashank)
 - [Spark X](https://github.com/sparkxxf)
 - [Stevesmit](https://github.com/stevesmit)
+- [stone16](https://github.com/stone16)
 - [terrywong028](https://github.com/terrywong028)
 - [tzhkai](https://github.com/tzhkai)
 - [watchdb](https://github.com/watchdb)
