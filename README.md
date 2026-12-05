@@ -355,6 +355,7 @@ List of some useful free online tools and sites
 - [**I love PDF** - (*Reduce file size while optimizing for maximal PDF quality*)](https://www.ilovepdf.com/compress_pdf)
 - [**Issuu Downloader - New** - (*Download the documents that you can find at Issuu*)](https://issuu.downloader.is/)
 - [**PDF escape** - (*The original online Free PDF editor & form filler*)](https://www.pdfescape.com/)
+- [**PDF Proof-to-Final Trim and Bleed Review** - (*Compare one corresponding page in a proof and a final PDF to check for changes to trim size or bleed on any side. No upload or account*)](https://kit.chcbz.net/tools/pdf-proof-final-trim-bleed-review/)
 - [**PDF Studio - Repair PDF** - (*Repair your corrupted PDF*)](https://pdfsstudio.com/repair-pdf)
 - [**PDF Toolbox** - (*Privacy-first browser-based PDF toolkit — compress, merge, split, convert, encrypt & decrypt PDFs. All processing done locally via WebAssembly, no file uploads*)](https://pdftoolbox.tech)
 - [**Scribd Downloader** - (*Download the Scribd documents in one click*)](https://scribd.downloader.tips/)
