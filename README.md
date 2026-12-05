@@ -373,6 +373,7 @@ List of some useful free online tools and sites
 ## <a name="excel"></a>**Excel**
 - [**DiffChecker - Excel** - (*Compare Excel files and other spreadsheets. Find the difference between two excel files and other spreadsheets*)](https://www.diffchecker.com/excel-compare/)
 - [**Excel to Markdown** - (*Convert XLSX, XLS, and CSV files to Markdown tables locally in the browser; no account or file upload required*)](https://exceltomd.com/excel-to-markdown)
+- [**CSV Creator** - (*Create, view and convert CSV files to and from Excel, JSON, SQL and more in the browser; no account or file upload required*)](https://csvcreator.com/en)
 
 ## <a name="fonts"></a>**Fonts**
 - [**Bit Font Maker 2** - (*Design and create your own fonts*)](https://www.pentacom.jp/pentacom/bitfontmaker2/)
