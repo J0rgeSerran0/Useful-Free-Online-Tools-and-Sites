@@ -523,6 +523,7 @@ List of some useful free online tools and sites
 - [**PickerSpin** - (*Spin a wheel to pick names or winners, roll dice, call bingo numbers, and make random teams — provably fair, no signup*)](https://pickerspin.co/)
 - [**PuzzleGenio** - (*Free online puzzle generator for jigsaw, crossword, word search and sudoku puzzles*)](https://www.puzzlegenio.com/)
 - [**Scrt.link** - (*Share a Secret - Link that only works one time and then self-destructs*)](https://scrt.link/)
+- [**Subskills** - (*Free sports technique videos sorted by sport, sub-skill and level*)](https://subskills.xyz/)
 - [**Ultimate Wheel Spin** (*Randomly pick names by spinning a wheel*)](https://ultimatewheelspin.com/)
 
 ## <a name="maps"></a>**Museums**
