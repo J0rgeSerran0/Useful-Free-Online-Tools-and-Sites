@@ -252,6 +252,7 @@ List of some useful free online tools and sites
 - [**gottrix** - (*Privacy-first browser-based file tools for PDF, image, audio, video and data conversion (500+ tools) — 100% client-side via WebAssembly, no uploads, works offline, 25+ languages. Closed-source, free to use.*)](https://gottrix.app)
 - [**HNGTools** - (*Free Calculators and Converters*)](https://www.hngtools.com)
 - [**Knexio** - (*Free online tools & calculators — AI tools, business calculators, games, formatters, and guides*)](https://knexio.xyz)
+- [**PDFHANA** - (*Free PDF and image tools in Korean: merge, split, compress and convert in your browser, no sign-up*)](https://pdfhana.com)
 - [**Length Converter** - (*Convert between Length units*)](https://convertlive.com/c/convert/length)
 - [**Mac Cable Bandwidth Calculator** - (*Check whether a USB-C, HDMI, DisplayPort, or Thunderbolt cable can drive 4K120, 5K60, or 6K on a Mac*)](https://retinadesk.com/tools/cable-bandwidth-calculator/)
 - [**Mac PPI Calculator & Retina Checker** - (*Calculate a monitor's pixel density and whether it renders Retina-sharp on macOS, with a HiDPI scaling preview*)](https://retinadesk.com/tools/ppi-calculator/)
