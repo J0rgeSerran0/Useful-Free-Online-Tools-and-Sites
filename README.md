@@ -236,6 +236,7 @@ List of some useful free online tools and sites
 - [**Area Converter** - (*Convert between Area units*)](https://convertlive.com/c/convert/area)
 - [**Audiobook Speed Calculator** - (*Free online tool to calculate audiobook listening time and playback speed*)](https://audiobookspeedcalculator.co/)
 - [**Calculator Campus** - (*Free practical online calculators with formulas, assumptions, worked examples, and named sources*)](https://www.calculatorcampus.com/)
+- [CalcHub](https://calc-hub.xyz) - (158+ free client-side calculators, unit converters, and brain games with zero signup)
 - [**CityDistance** - (*Calculate distance between cities*)](https://citydistance.io/)
 - [**Concrete Calculator Hub** - (*Free concrete calculators for slabs, footings, columns, and bags with cost estimates*)](https://concreteestimatorhub.com/)
 - [**Convert to PDF** - (*Converts text files to PDF*)](https://ebook.online-convert.com/convert-to-pdf)
