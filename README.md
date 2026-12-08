@@ -447,6 +447,7 @@ List of some useful free online tools and sites
 - [**Ezgif - GIF Maker** - (*Online GIF maker and image editor*)](https://ezgif.com/maker)
 - [**Fotools - Free images converter** - (*Convert images to AVIF*)](https://www.fotools.com/tools/image-convert-avif)
 - [**Free Image Merger** - (*Merge images side by side, stacked, in a grid, or freestyle in the browser without uploading files*)](https://freeimagemerger.com)
+- [**Free Online Image Converter**](https://freeonlineimageconverter.com/) - (*Convert, compress, resize and crop JPG, PNG, WebP, HEIC, AVIF and SVG images free in your browser — no sign-up, files never uploaded*
 - [**HEICtoJPEG** - (*Convert HEIC photos to JPEGs*)](https://heictojpg.com/)
 - [**HEICtoPNG** - (*Convert HEIC photos to PNGs*)](https://convertio.co/en/heic-png/)
 - [**Image to Base64** - (*Convert image to Base64*)](https://base64.guru/converter/encode/image)
