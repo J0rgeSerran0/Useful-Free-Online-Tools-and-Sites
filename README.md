@@ -346,6 +346,7 @@ List of some useful free online tools and sites
 - [**Visme** - (*Visual brand experiences*)](https://dashboard.visme.co/v2/projects/own)
 
 ## <a name="documents"></a>**Documents**
+- [**500Toolbox PDF Compressor** - (*Compress PDF files online for free*)](https://www.500toolbox.com/tools/pdf/pdf-compressor)
 - [**Adobe Compress PDF** - (*Drag and drop a PDF to reduce its file size fast*)](https://www.adobe.com/in/acrobat/online/compress-pdf.html)
 - [**Convertio** - (*Converts EPUB to PDF*)](https://convertio.co/es/epub-pdf/)
 - [**Delete PDF Pages** - (*Delete pages from a PDF file*)](https://www.convertidor.mx/herramientas/quitar-paginas-de-pdf.html)
@@ -424,6 +425,7 @@ List of some useful free online tools and sites
 - [**World Vector Logo** - (*Brand logos in SVG format*)](https://worldvectorlogo.com/)
 
 ## <a name="images_and_graphics"></a>**Images and Graphics**
+- [**500Toolbox Remove Background** - (*Remove image backgrounds online for free*)](https://www.500toolbox.com/tools/image/remove-background)
 - [**A Box of Tools** - (*35 browser file tools for images, video, audio, PDFs and text - nothing is uploaded and each one works offline*)](https://abox.tools/)
 - [**Avatar Maker** - (*Create your own avatar online*)](https://avatarmaker.com/)
 - [**Base64 Image Encoder & Decoder** - (*Encode an image to Base64, or decode Base64 to an image*)](https://www.appdevtools.com/base64-image-encoder-decoder)
@@ -844,6 +846,7 @@ List of some useful free online tools and sites
 - [**PartSouq** - (*Auto Parts Around the World*)](https://partsouq.com/)
 
 ## <a name="videos"></a>**Videos**
+- [**500Toolbox Video Compressor** - (*Compress video files online for free*)](https://www.500toolbox.com/tools/video/compressor)
 - [**Clideo** - (*Video tools*)](https://clideo.com/tools/)
 - [**Extract Audio From Video** - (*Extract and download the audio from a video, or remove the audio from a video*)](https://www.onlineconverter.com/extract-audio-from-video)
 - [**Ezgif - GIF to Video** - (*GIF to MP4 converter*)](https://ezgif.com/gif-to-mp4) 
