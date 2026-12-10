@@ -347,6 +347,7 @@ List of some useful free online tools and sites
 
 ## <a name="documents"></a>**Documents**
 - [**Adobe Compress PDF** - (*Drag and drop a PDF to reduce its file size fast*)](https://www.adobe.com/in/acrobat/online/compress-pdf.html)
+- [**ALink PDF to HTML** - (*Convert PDF pages into a downloadable HTML document locally in your browser, without an account*)](https://tools.alinkgram.com/pdf-to-html/).
 - [**Convertio** - (*Converts EPUB to PDF*)](https://convertio.co/es/epub-pdf/)
 - [**Delete PDF Pages** - (*Delete pages from a PDF file*)](https://www.convertidor.mx/herramientas/quitar-paginas-de-pdf.html)
 - [**DiffChecker - Documents** - (*Compare documents. Find the difference between Word or PDF files*)](https://www.diffchecker.com/word-pdf-compare/)
