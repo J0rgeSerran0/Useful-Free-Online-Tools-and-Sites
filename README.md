@@ -471,6 +471,7 @@ List of some useful free online tools and sites
 - [**WEBp to PNG** - (*Convert WEBp to PNG*)](https://www.convertidor.mx/herramientas/convertir-webp-a-png.html)
 
 ## <a name="json"></a>**JSON**
+- [**Dr.Find JSON Formatter & Validator** - (*Format, minify and validate JSON in your browser*)](https://mtansari8765lab.github.io/findaro/tools/json-formatter/)
 - [**JSON Diff** - (*The semantic JSON compare tool*)](http://jsondiff.com/)
 - [**JSON Editor Online** - (*Online editor for JSON files*)](https://jsoneditoronline.org/)
 - [**JSON Minifier** - (*Minify your JSON data online to reduce file size*)](https://99tools.net/json-minifier/)
