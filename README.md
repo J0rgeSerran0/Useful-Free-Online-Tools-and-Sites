@@ -341,6 +341,7 @@ List of some useful free online tools and sites
 - [**DrawDB** - (*Database design editor, data-modeler, and SQL generator*)](https://www.drawdb.app/)
 - [**Drawio** - (*Flowchart Maker & Online Diagram Software*)](https://app.diagrams.net/)
 - [**Excalidraw** - (*Whiteboard*)](https://excalidraw.com/)
+- [**Kite** - (*Design canvas you share with your AI agents*)](https://kite.new/)
 - [**Stitch** - (*Design with AI*)](https://stitch.withgoogle.com/)
 - [**Vectr** - (*Free Vector Grpahics Software*)](https://vectr.com/)
 - [**Visme** - (*Visual brand experiences*)](https://dashboard.visme.co/v2/projects/own)
