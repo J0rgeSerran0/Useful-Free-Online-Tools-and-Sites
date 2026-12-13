@@ -760,6 +760,7 @@ List of some useful free online tools and sites
 - [**RevealTheme** - (*Detect what WordPress theme, plugins, and page builder a site uses*)](https://revealtheme.com/)
 
 ## <a name="sharing"></a>**Sharing**
+- [**FileToLink** - (*Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month*)](https://filetolink.app/)
 - [**Imgbb** - (*Upload & Share your images*)](https://imgbb.com/)
 - [**MyAirBridge** - (*Allows the use of end-to-end encryption with a secure data transmission*)](https://www.myairbridge.com/en/#!/)
 - [**WeTransfer** - (*Transfer files and share them with other users*)](https://wetransfer.com/)
