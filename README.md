@@ -827,6 +827,7 @@ List of some useful free online tools and sites
 - [**Killed by Google** - (*List of dead Google products/services*)](https://killedbygoogle.com/)
 - [**Killed by Microsoft** - (*List of dead Microsoft products/services*)](https://killedbymicrosoft.info/)
 - [**The Google Cemetery** - (*List of dead Google products/services*)](https://gcemetery.co/)
+- [**Vodka GTA Hardware Checker** - (*Check GPU architecture, VRAM, CPU instruction support, and operating system compatibility for the Vodka compatibility layer in your browser*)](https://vodkagta.com/#checker)
 
 ## <a name="time"></a>**Time**
 - [**Greenwich Mean Time** - (*Check current time anywhere*)](https://greenwichmeantime.com/)
