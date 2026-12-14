@@ -454,6 +454,7 @@ List of some useful free online tools and sites
 - [**JPG to PNG** - (*Convert JPEG to PNG*)](https://www.convertidor.mx/herramientas/convertir-jpg-a-png.html)
 - [**JustInBrowser Favicon Generator** - (*Generate a multi-size favicon.ico from any PNG in the browser*)](https://www.justinbrowser.com/tools/favicon-generator)
 - [**JustInBrowser Image Annotator** - (*Annotate screenshots with arrows, text, numbered steps, and blur or pixelate redaction*)](https://www.justinbrowser.com/tools/image-annotator)
+- [**Mufeedo Image Compressor** - (*Compress JPG, PNG and WebP images with a quality slider and a live before/after size comparison, no signup*)](https://mufeedo-site.github.io/image-compressor/)
 - [**NightCafé** - (*Create Something Amazing*)](https://creator.nightcafe.studio/create/text-to-image)
 - [**Pexels** - (*Free Stock Photos, Royalty Free Images and Videos Shared by creators*)](https://www.pexels.com/)
 - [**Pixabay Images** - (*Royalty free Images and Royalty-Free stock*)](https://pixabay.com/)
