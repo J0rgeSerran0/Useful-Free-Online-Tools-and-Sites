@@ -876,6 +876,7 @@ List of some useful free online tools and sites
 - [**ScaffoldHub** - (*The javascript/typescript full-stack web application generator*)](https://scaffoldhub.io/)
 - [**Silex** - (*Free Website Builder*)](https://silex.me/)
 - [**Tiny Scan** - (*Effortlessly Dive into URL Details*)](https://www.tiny-scan.com/)
+- [**ToolsStudio** - (*Free collection of 60 browser tools for PDFs, images, data, text and code; no signup, files are processed in the browser*)](https://toolsstudio.org/)
 - [**urlscan.io** - (*A sandbox for the web*)](https://urlscan.io/)
 - [**WayBackMachine** - (*Internet Screenshots - Web Pages Saved*)](http://web.archive.org/)
 
