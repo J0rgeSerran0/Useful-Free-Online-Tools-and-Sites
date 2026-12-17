@@ -852,6 +852,7 @@ List of some useful free online tools and sites
 - [**Ezgif - Video to PNG** - (*MP4 video to PNG converter*)](https://ezgif.com/video-to-png)
 - [**MKV to MP4** - (*MKV to MP4 converter*)](https://www.convertidor.mx/herramientas/convertir-mkv-a-mp4.html)
 - [**MOV to MP4 Converter** - (*Convert MOV to MP4 online, for free*)](https://www.freeconvert.com/mov-to-mp4)
+- [**SpokesX Free Video Tools** - (*Five free browser tools for short-form video spoken script timing, 9:16 safe-zone framing, production cost estimates and pre-publish disclosure checklists - no signup*)](https://www.spokesx.com/tools)
 - [**TikTok Video Downloader** - (*Download TikTok videos in MP4 format*)](https://www.convertidor.mx/herramientas/descargar-videos-tiktok.html)
 - [**Trim Video** - (*Trim or cut video of any format*)](https://online-video-cutter.com/es/)
 - [**UnScreen** - (*Remove Video Background [only for videos of 5 seconds]*)](https://unscreen.pro/)
