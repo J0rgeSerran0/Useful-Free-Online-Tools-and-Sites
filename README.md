@@ -626,6 +626,7 @@ List of some useful free online tools and sites
 - [**Meteo Blue** - (*Weather close to you*)](https://www.meteoblue.com/)
 - [**Moon Phases (2024)** - (*Dates and hours of all Moon Phases in 2024*)](https://www.calendar-12.com/moon_phases/2024#)
 - [**Moon Phases (2025)** - (*Dates and hours of all Moon Phases in 2025*)](https://www.calendar-12.com/moon_phases/2025#)
+- [**Moon Phases (2027)** - (*Dates and hours of all Moon Phases in 2027, printable, in German*)](https://sternzeichenrechner.de/mondkalender-2027)
 - [**Photography Calculator** - (*Online tools for photographers*)](https://www.photoandtips.com/photography-calculator/)
 - [**Ventusky** - (*Calculates the wind speed and other weather information*)](https://www.ventusky.com/)
 
