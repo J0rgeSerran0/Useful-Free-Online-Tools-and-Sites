@@ -451,6 +451,7 @@ List of some useful free online tools and sites
 - [**HEICtoPNG** - (*Convert HEIC photos to PNGs*)](https://convertio.co/en/heic-png/)
 - [**Image to Base64** - (*Convert image to Base64*)](https://base64.guru/converter/encode/image)
 - [**Image to PDF** - (*Convert images to PDF*)](https://www.convertidor.mx/herramientas/convertir-imagen-a-pdf.html)
+- [**Images Upscale - Increase Image Resolution** - (*Enlarge low-resolution JPG, PNG, and transparent WebP images 2x or 4x in the browser with 2 free daily credits, no login, and no watermarks*)](https://www.images-upscale.com/en/increase-image-resolution)
 - [**JPG to PNG** - (*Convert JPEG to PNG*)](https://www.convertidor.mx/herramientas/convertir-jpg-a-png.html)
 - [**JustInBrowser Favicon Generator** - (*Generate a multi-size favicon.ico from any PNG in the browser*)](https://www.justinbrowser.com/tools/favicon-generator)
 - [**JustInBrowser Image Annotator** - (*Annotate screenshots with arrows, text, numbered steps, and blur or pixelate redaction*)](https://www.justinbrowser.com/tools/image-annotator)
