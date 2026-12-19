@@ -730,6 +730,7 @@ List of some useful free online tools and sites
 - [**QR Code Reader** - (*Read the text data from a QR code image*)](https://www.appdevtools.com/qrcode-reader)
 - [**QR.io** - (*Generate QR Codes in different formats*)](https://qr.io/)
 - [**QRCode.show** - (*Generate QR code easily for free*)](https://qrcode.show/)
+- [**QRevermore** - (*Turn CSV rows into static QR codes and check scan quality before printing*)](https://qrevermore.com/)
 
 ## <a name="radio_and_tv"></a>**Radio & TV**
 - [**Emisora (Spain)** - (*Radio channels from Spain*)](https://emisora.org.es/)
