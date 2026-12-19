@@ -228,6 +228,7 @@ List of some useful free online tools and sites
 
 ## <a name="bread_and_baker"></a>**Bread and Baker**
 - [**Simple Sourdough Calculator** - (*A calculator for the Home Baker using Baker's Math. No more mental math in the kitchen.*)](https://sourdoughcalculator.info/)
+- [**Velora Foods Fresh Yeast to Instant Yeast Calculator** - (*Free in-browser converter for fresh yeast to instant dry yeast in grams, with no sign-up.*)](https://velorafoods.store/fresh-yeast-to-instant-calculator/)
 
 ## <a name="calculators_and_converters"></a>**Calculators & Converters**
 - [**Acalcia** - (*Free no-signup money & tax calculators for freelancers, online sellers, and creators — self-employment & quarterly tax, marketplace/payment fees, pricing/margin, and a PDF invoice generator. 100% in-browser*)](https://acalcia.com)
