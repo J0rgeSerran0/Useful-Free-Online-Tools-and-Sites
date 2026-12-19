@@ -467,6 +467,7 @@ List of some useful free online tools and sites
 - [**The Spriters Resource** - (*Collection, archival, and appreciation of materials from video games*)](https://www.spriters-resource.com/)
 - [**ToolBench** - (*Free browser-based image converter, compressor, resizer, cropper and watermark tool — no upload, no sign-up*)](https://mytoolsbench.com)
 - [**Toolerax** - (*Compress, resize, crop and convert images, and remove backgrounds with an AI model that runs locally in the browser — no upload, no signup*)](https://toolerax.com/category/image-tools)
+- [**UMD SVG to PNG Converter** - (*Converts SVG files to PNG locally in the browser, free, no sign-up or uploads*)](https://umd.designoasisco.com/tools/svg-to-png).
 - [**Unsplash** - (*Souce images from Internet*)](https://unsplash.com/)
 - [**WEBp to PNG** - (*Convert WEBp to PNG*)](https://www.convertidor.mx/herramientas/convertir-webp-a-png.html)
 
