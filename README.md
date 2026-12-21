@@ -489,6 +489,7 @@ List of some useful free online tools and sites
 - [**arXiv.org** - (*Open-access archive*)](https://arxiv.org/)
 
 ## <a name="maps_gps"></a>**Maps and GPS**
+- [**CountyMapFinder** - (*Free US county, FIPS, and multi-county ZIP lookup map with watermark-free printable US and Texas maps*)](https://countymapfinder.com/)
 - [**Epsg.io** - (*Coordinate Systems Worldwide*)](https://epsg.io/map#srs=4326&x=-3.703406&y=40.416846&z=20&layer=streets)
 - [**GeoJson.io** - (*Quick, simple tool for creating, viewing, and sharing maps*)](https://geojson.io/)
 - [**Google Earth** - (*3D Map*)](https://earth.google.com/web/)
