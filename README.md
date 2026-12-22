@@ -220,6 +220,7 @@ List of some useful free online tools and sites
 - [**EAN 8** - (*Generates EAN8 Barcode*)](https://barcode.tec-it.com/en/EAN8)
 - [**EAN 13** - (*Generates EAN13 Barcode*)](https://barcode.tec-it.com/en/EAN13)
 - [**EAN 14** - (*Generates EAN14 Barcode*)](https://barcode.tec-it.com/en/EAN14)
+- [**ISBN Barcode Generator for KDP** - (*Generates an ISBN-13 book barcode as SVG from an ISBN-10 or ISBN-13 for Amazon KDP covers. Runs in the browser, free, no signup*)](https://bookcoverslab.com/tools/kdp-barcode-generator)
 - [**UPC-A** - (*Generates UPC-A Barcode*)](https://barcode.tec-it.com/en/UPCA)
 - [**UPC-E** - (*Generates UPC-E Barcode*)](https://barcode.tec-it.com/en/UPCE)
 
