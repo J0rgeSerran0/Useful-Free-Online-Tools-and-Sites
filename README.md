@@ -506,6 +506,7 @@ List of some useful free online tools and sites
 - [**Markdown Emoji Markup** - (*Complete list of github markdown emoji markup*)](https://gist.github.com/rxaviers/7360908)
 - [**Markdown Free** - (_Convert Markdown to PDF, Word, EPUB, HTML and TXT in your browser — no signup, no watermark, files never stored_)](https://www.markdown.free)
 - [**Markdown Tables generator** - (*Copy/Paste a table to convert it to Markdown*)](https://www.tablesgenerator.com/markdown_tables)
+- [**MD Convert: Paste to Markdown** - (*Convert rich text copied from web pages into Markdown headings, lists, links and simple tables in the browser; no account needed*)](https://mdconvert.net/paste-to-markdown)
 - [**StackEdit** - (*In-Browser Markdown Editor*)](https://stackedit.io/app)
 - [**Table Convert** - (*Convert Excel to Markdown Table Online*)](https://tableconvert.com/)
 
