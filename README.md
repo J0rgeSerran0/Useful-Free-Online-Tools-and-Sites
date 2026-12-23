@@ -514,6 +514,7 @@ List of some useful free online tools and sites
 
 ## <a name="miscelanea"></a>**Miscelanea**
 - [**Avion Safety Network** - (*Database of aerial accidents since 1930*)](https://aviation-safety.net/)
+- [**Bracketmade** - (*Tournament bracket generator: elimination, round robin and Swiss, free up to 16 teams with no signup*)](https://bracketmade.com/)
 - [**Codeswap** - (*815+ free browser-based developer tools spanning JSON, regex, converters, and more, no signup*)](https://codeswap.net/)
 - [**Dictation** - (*Speech recognition to write emails and documents in Google Chrome*)](https://dictation.io/)
 - [**GitHub Star History** - (*Compare GitHub Projects by stars*)](https://www.star-history.com/)
