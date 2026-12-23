@@ -829,6 +829,7 @@ List of some useful free online tools and sites
 - [**The Google Cemetery** - (*List of dead Google products/services*)](https://gcemetery.co/)
 
 ## <a name="time"></a>**Time**
+- [**Boxing Round Timer** - (*Free browser round timer for boxing and HIIT, adjustable rounds, work and rest, warm-up countdown and bell*)](https://z-ax.com/boxingtimer/boxing-round-timer/)
 - [**Greenwich Mean Time** - (*Check current time anywhere*)](https://greenwichmeantime.com/)
 - [**The World Clock** - (*Find current time, weather, sun, moon, and mucho more...*)](https://www.timeanddate.com/worldclock/)
 - [**What time is?** - (*Check the time around the world*)](https://time.is/)
