@@ -730,6 +730,7 @@ List of some useful free online tools and sites
 - [**QR Code Reader** - (*Read the text data from a QR code image*)](https://www.appdevtools.com/qrcode-reader)
 - [**QR.io** - (*Generate QR Codes in different formats*)](https://qr.io/)
 - [**QRCode.show** - (*Generate QR code easily for free*)](https://qrcode.show/)
+- [**WiFi QR Code Poster Generator** - (*Type a network name and password, get a QR code guests scan to join, then save a PNG or print an A4 or A5 poster, runs in the browser*)](https://z-ax.com/wifiqr/generator/)
 
 ## <a name="radio_and_tv"></a>**Radio & TV**
 - [**Emisora (Spain)** - (*Radio channels from Spain*)](https://emisora.org.es/)
