@@ -283,6 +283,7 @@ List of some useful free online tools and sites
 - [**UnitConv** - (*Convert common measurement units in six languages*)](https://unitconv.online/)
 - [**UtilGears** - (*100+ free, privacy-first calculators, converters and text/developer tools — no signup, runs in your browser*)](https://utilgears.com)
 - [**Volume Converter** - (*Convert between Volume units*)](https://convertlive.com/c/convert/volume)
+- [**Water Intake Calculator** - (*Daily water target in ml, oz and cups from weight, exercise and climate, with an hour by hour drinking schedule and EFSA reference figures*)](https://z-ax.com/water/water-intake-calculator/)
 - [**Weight Converter** - (*Convert between Weight units*)](https://convertlive.com/c/convert/weight)
 
 ## <a name="charts"></a>**Charts**
