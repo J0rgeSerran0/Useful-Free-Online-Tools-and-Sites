@@ -352,6 +352,7 @@ List of some useful free online tools and sites
 - [**DiffChecker - Documents** - (*Compare documents. Find the difference between Word or PDF files*)](https://www.diffchecker.com/word-pdf-compare/)
 - [**Extract PDF Pages** - (*Extract certain pages from a pdf file*)](https://www.convertidor.mx/herramientas/extraer-paginas-de-pdf.html)
 - [**FillSign** - (*Fill out and sign PDF forms entirely in your browser — 100% client-side, no upload, no signup*)](https://fillsign.app)
+- [GladDoc PDF Tools](https://gladdoc.com/pdf-tools) - Free browser-based PDF tools to merge, compress to an exact size, convert, edit and sign PDFs, with files staying on your device and no sign-up, daily limit or watermark.
 - [**I love PDF** - (*Reduce file size while optimizing for maximal PDF quality*)](https://www.ilovepdf.com/compress_pdf)
 - [**Issuu Downloader - New** - (*Download the documents that you can find at Issuu*)](https://issuu.downloader.is/)
 - [**PDF escape** - (*The original online Free PDF editor & form filler*)](https://www.pdfescape.com/)
