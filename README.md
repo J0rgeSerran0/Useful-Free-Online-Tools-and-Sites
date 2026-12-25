@@ -772,6 +772,7 @@ List of some useful free online tools and sites
 ## <a name="shopping_prices_and_stores"></a>**Shopping, Prices & Stores**
 - [**CamelCamelCamel** - (*Prices tracker for an Amazon product*)](https://camelcamelcamel.com/)
 - [**Keepa** - (*International Amazon Prices*)](https://keepa.com/#!)
+- [**PriceInfo** - (*Find a product by model or barcode and compare store offers across European markets*)](https://priceinfo.eu/)
 
 ## <a name="slides"></a>**Slides**
 - [**View PPS Online** - (*Open and view PPS documents online*)](https://products.groupdocs.app/viewer/pps)
