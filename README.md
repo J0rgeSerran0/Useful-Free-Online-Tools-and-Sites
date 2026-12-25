@@ -681,6 +681,7 @@ List of some useful free online tools and sites
 - [**MockApi** - (*The easiest way to mock REST APIs!*)](https://mockapi.io/)
 - [**Music for Programming** - (*Music to hear when we are programming*)](https://musicforprogramming.net/latest/)
 - [**ngrok** - (*Programmable network edge that adds connectivity, security, and observability to your apps with no code changes*)](https://ngrok.com/)
+- [**Number Base Converter** - (*Convert integers between binary, decimal and hexadecimal, exact beyond 64 bits. Runs in the browser, no signup*)](https://base-converter.com/)
 - [**Nutilz - Base64 Encoder & Decoder** - (*Free online Base64 encoder/decoder for text and files, runs entirely in the browser, no signup*)](https://nutilz.com/base64)
 - [**Nutilz - Regex Tester** - (*Free online regex tester with live match highlighting, runs entirely in the browser, no signup*)](https://nutilz.com/regex-tester)
 - [**Octal to Binary Converter** - (*Octal to binary converter tool*)](https://www.binaryhexconverter.com/octal-to-binary-converter)
