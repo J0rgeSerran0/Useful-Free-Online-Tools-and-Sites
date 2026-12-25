@@ -327,6 +327,7 @@ List of some useful free online tools and sites
 ## <a name="data"></a>**Data**
 - [**DeDupeList** - (*Remove duplicate lines from a list*)](https://dedupelist.com/)
 - [**Remove Duplicate** - (*Online tool to remove duplicate lines*)](https://removeduplicateonline.com/)
+- [**Zetrenoid** - (*Free browser-based tools for CSV, Excel, Parquet, and SQLite data files - clean, validate, merge, split, and convert locally with no signup*)](https://zetrenoid.com/)
 
 ## <a name="databases"></a>**Databases**
 - [**ChartDB** - (*Create the diagram for your databases*)](https://app.chartdb.io/)
