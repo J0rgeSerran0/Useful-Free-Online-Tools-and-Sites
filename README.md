@@ -315,6 +315,7 @@ List of some useful free online tools and sites
 - [**HTML Colors** - (*HTML Color Chart*)](https://html-color-codes.info/)
 - [**HTML Colors Picker** - (*HTML Color Picker*)](https://www.w3schools.com/colors/colors_picker.asp)
 - [**JustInBrowser Color and Gradient Converter** - (*Convert between HEX, RGB, and HSL and build CSS gradients with a visual editor*)](https://www.justinbrowser.com/tools/color-gradient-converter)
+- [**PaintLRV** - (*Paint LRV checker and side by side color comparison for Sherwin-Williams and Benjamin Moore*)](https://paintlrv.com/)
 - [**RGB to HEX** - (*RGB to HEX Color Converter*)](https://www.rgbtohex.net/)
 - [**US Brand Colors** - (*Brand Colors and Palettes*)](https://usbrandcolors.com/)
 
