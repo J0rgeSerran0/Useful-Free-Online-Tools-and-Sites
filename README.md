@@ -280,6 +280,7 @@ List of some useful free online tools and sites
 - [**Tooletto**] - (*Free online tools that run entirely in your browser — compress images, edit PDFs, format code and convert files. No upload, no signup, no limits*)](https://tooletto.com)
 - [**ToolsNova** - (*100 free browser-based tools for developers, traders and analysts. JSON formatter, Base64 encoder, hash generator, XAU/USD pip calculator and more. No signup, 100% client-side*)](https://toolsnova.net)
 - [**Torque Converter** - (*Convert between Torque units*)](https://convertlive.com/c/convert/torque)
+- [**UAE Gratuity Calculator** - (*Free calculator for UAE end-of-service gratuity from basic salary and years of service, with formula and worked example, no sign-up*)](https://freewebtools-hub.blogspot.com/2026/12/uae-gratuity-calculator.html)
 - [**UnitConv** - (*Convert common measurement units in six languages*)](https://unitconv.online/)
 - [**UtilGears** - (*100+ free, privacy-first calculators, converters and text/developer tools — no signup, runs in your browser*)](https://utilgears.com)
 - [**Volume Converter** - (*Convert between Volume units*)](https://convertlive.com/c/convert/volume)
