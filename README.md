@@ -550,6 +550,7 @@ List of some useful free online tools and sites
 - [**Chord Progression Generator** - (*Create musically intelligent chord progressions*)](https://liotier.github.io/AkaiMPC/AkaiMPCChordProgressionGenerator/)
 - [**ChordGen** - (*AI Chord Progression Generator*)](https://www.chordgen.org/)
 - [**Chosic** - (*Find genre of song or artist and discover genres*)](https://www.chosic.com/music-genre-finder/)
+- [**Chroma Audio Mix Doctor** - (*Free browser-based local audio mix analyzer for ITU-R BS.1770 LUFS, 4x True Peak, crest factor, sub-bass mono phase, and stereo width with zero uploads*)](https://haidood.github.io/chroma-release/tools/mix-doctor/)
 - [**Chrome Music Lab - Song Maker** - (*To make a song, add notes by clicking the grid*)](https://musiclab.chromeexperiments.com/Song-Maker/)
 - [**Daily Training** - (*Games to start your ear training session*)](https://www.soundgym.co/dashboard/gym)
 - [**DAW - WavTool** - (*Make music production more accessible, fun, and fulfilling*)](https://wavtool.com/)
