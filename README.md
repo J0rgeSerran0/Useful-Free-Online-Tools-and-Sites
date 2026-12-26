@@ -245,6 +245,7 @@ List of some useful free online tools and sites
 - [**Data Size Converter** - (*Convert between Data size units*)](https://convertlive.com/c/convert/data-size)
 - [**DoItSwift** - (*Privacy-first browser tools — image conversion, PDF editing, HEIC/WebP/AVIF converter, image compressor, 40+ calculators, word counter, Lorem Ipsum generator, and more. No server upload, no signup, 100% browser-based, Unlimited use, No watermarks, Works offline. Everything runs in your browser*)](https://doitswift.com)
 - [**Easy Calculation** - (*Free Calculators and Converters*)](https://www.easycalculation.com/)
+- [**Elegant Life Calculators** - (*Free browser calculators for home, money, health, maths and everyday jobs, with worked examples and downloadable results. No sign-up*)](https://elegantlifeguides.com/calculators/)
 - [**Energy Converter** - (*Convert between Energy units*)](https://convertlive.com/c/convert/energy)
 - [**Eon Tools** - (*Thousands of tools that run instantly in your browser. No sign ups, no waiting, no unnecessary friction.*)](https://eontools.com/)
 - [**File Converter** - (*Supports nearly all audio, video, document, ebook, archive, image, spreadsheet, and presentation formats*)](https://cloudconvert.com/)
