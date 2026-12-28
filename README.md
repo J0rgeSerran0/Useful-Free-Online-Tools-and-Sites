@@ -209,6 +209,7 @@ List of some useful free online tools and sites
 - [**TikTok and YouTube Audio Download** - (*Download M4A to MP3 from TikTok and YouTube through URL*)](https://www.convertidor.mx/herramientas/descargar-audio-tiktok-youtube.html)
 - [**Tunebat** - (*Key & BPM Database and Music Finder*)](https://tunebat.com/)
 - [**Video to MP3** - (*Convert videos to audio MP3 format*)](https://www.convertidor.mx/herramientas/convertidor-de-video-a-mp3.html)
+- [**Vizz.fm** - (*Free music visualizer that reacts to your computer's audio, a file, a SoundCloud link, internet radio or your mic, no signup*)](https://vizz.fm/)
 - [**Wav2Png** - (*Audio to Image Converter and viceversa*)](https://directmusic.me/wav2png/)
 
 ## <a name="banks"></a>**Banks**
@@ -929,6 +930,7 @@ Thanks to:
 - [Losang](https://github.com/nineinch99)
 - [mainliufeng](https://github.com/mainliufeng)
 - [Manikhan345](https://github.com/Manikhan345)
+- [Mathew Preziotte](https://github.com/preziotte)
 - [Md Shohanur Rahman](https://github.com/sarkarsrshohan)
 - [Mhmd-Husseini](https://github.com/Mhmd-Husseini)
 - [Mohammed Almuhanna](https://github.com/Goo6i)
