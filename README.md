@@ -80,6 +80,7 @@ List of some useful free online tools and sites
 [![](https://img.shields.io/badge/Contributors-70db70?style=for-the-badge)](#contributors)
 
 ## <a name="3d_vr_irl"></a>**3D, VR and IRL**
+- [**Nyzora 3D Viewer** - (*Open STL, GLB and OBJ files in your browser, no upload, no account*)](https://nyzora.fr/en/tools/3d-viewer)
 - [**Vectary** - (*Free online 3D design*)](https://app.vectary.com/)
 - [**ViewSTL** - (*View 3D STL files directly in your browser*)](https://www.viewstl.com/)
 
