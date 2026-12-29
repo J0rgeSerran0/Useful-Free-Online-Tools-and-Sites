@@ -744,6 +744,7 @@ List of some useful free online tools and sites
 - [**FetchFox - Scrape anything with AI** - (*Extract any data from any website with just a prompt*)](https://fetchfox.ai/)
 
 ## <a name="search"></a>**Search**
+- [**Altworthy** - (*Find alternatives to Big Tech apps and check who owns them*)](https://altworthy.com/)
 - [**Biblioteca Universidad Complutense** - (*Spanish - Search books, articles and other documents of this University Library*)](https://biblioteca.ucm.es/librose)
 - [**Google Lens - App** - (*Search what you see*)](https://lens.google/)
 - [**Google Lens - Web Browser** - (*Search what you see*)](https://www.google.com/?olud)
