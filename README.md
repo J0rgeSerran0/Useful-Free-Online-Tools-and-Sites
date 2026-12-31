@@ -361,6 +361,7 @@ List of some useful free online tools and sites
 - [**SheetRender** - (*Split a mail merge PDF into separate, named files in your browser with no upload or signup*)](https://sheetrender.com/tools/split-mail-merge-pdf)
 - [**Small PDF** - (*Reduce the size of your PDF online*)](https://smallpdf.com/compress-pdf)
 - [**Toolerax** - (*Merge, split, compress, rotate and convert PDFs — most tools run in the browser with no upload, no signup and no watermark*)](https://toolerax.com/category/pdf-tools)
+- [**ToolyPDF** - (*Merge, split, compress and convert PDFs in the browser, with no upload, no account and no size limit*)](https://toolypdf.com)
 - [**Word to PDF** - (*Convert Word documents to PDF*)](https://www.convertidor.mx/herramientas/convertir-docx-a-pdf.html)
 
 ## <a name="email"></a>**Email**
