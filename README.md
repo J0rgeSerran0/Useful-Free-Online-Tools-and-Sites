@@ -961,4 +961,3 @@ Thanks to:
 - [zhenglev](https://github.com/zhenglev)
 
 <details>
-- [**Joule to Calorie Converter** - (*Free bidirectional energy converter distinguishing thermochemical cal_th (4.184 J), 
