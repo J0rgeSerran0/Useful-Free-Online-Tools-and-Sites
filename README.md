@@ -237,6 +237,7 @@ List of some useful free online tools and sites
 - [**Audiobook Speed Calculator** - (*Free online tool to calculate audiobook listening time and playback speed*)](https://audiobookspeedcalculator.co/)
 - [**Calculator Campus** - (*Free practical online calculators with formulas, assumptions, worked examples, and named sources*)](https://www.calculatorcampus.com/)
 - [**CityDistance** - (*Calculate distance between cities*)](https://citydistance.io/)
+- [**Concrete Calculator** - (*Free concrete volume, bag count, mix ratio and cost estimator in cubic yards, m³, CFT and Brass; no signup*)](https://concretecalculatorr.store/)
 - [**Concrete Calculator Hub** - (*Free concrete calculators for slabs, footings, columns, and bags with cost estimates*)](https://concreteestimatorhub.com/)
 - [**Convert to PDF** - (*Converts text files to PDF*)](https://ebook.online-convert.com/convert-to-pdf)
 - [**ConvertPrivately** - (*Privacy-first file conversion and utility tools for PDFs, images, documents, and data — 250+ tools, almost all run in-browser with no uploads or tracking*)](https://convertprivately.com)
