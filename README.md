@@ -270,6 +270,7 @@ List of some useful free online tools and sites
 - [**Nutilz - Mortgage Calculator** - (*Calculate monthly mortgage payments including principal, interest, PMI, property taxes, and homeowners insurance — enter home price and down payment for an instant estimate. Free, no signup*)](https://nutilz.com/mortgage-calculator)
 - [**Nutilz - Square Footage Calculator** - (*Free browser-based calculator for square footage, room area, and material coverage estimates — no signup, works for rectangular, circular, and irregular spaces*)](https://nutilz.com/square-footage-calculator)
 - [**Percentage Calculator** - (*Calculate Percentages*)](https://www.thecalculator.website/percentage-calculator)
+- [**Pool Volume Calculator** - (*Free home pool capacity in US gallons, litres, Imperial gallons and m3 by shape and water depth*)](https://poolvolumecalculator.site/)
 - [**Power Converter** - (*Convert between Power units*)](https://convertlive.com/c/convert/power)
 - [**Pressure Converter** - (*Convert between Pressure units*)](https://convertlive.com/c/convert/pressure)
 - [**RAID / ZFS / unRAID Storage Calculator** - (*Usable capacity, fault tolerance, and cost per TB across RAID, ZFS, and unRAID*)](https://dalil-tech.com/raid-calculator)
