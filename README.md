@@ -284,6 +284,7 @@ List of some useful free online tools and sites
 - [**UtilGears** - (*100+ free, privacy-first calculators, converters and text/developer tools — no signup, runs in your browser*)](https://utilgears.com)
 - [**Volume Converter** - (*Convert between Volume units*)](https://convertlive.com/c/convert/volume)
 - [**Weight Converter** - (*Convert between Weight units*)](https://convertlive.com/c/convert/weight)
+- [**YouTube Studio CSV Profit Calculator** - (*Compare video revenue with production costs and editing time using a local CSV or sample videos*)](https://aimakemoney.io/youtube-studio-profit-calculator)
 
 ## <a name="charts"></a>**Charts**
 - [**Live Gap Charts** - (*Create your Chart*)](https://charts.livegap.com/app.php?lan=en&gallery=bar)
